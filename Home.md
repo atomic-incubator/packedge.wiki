@@ -2,4 +2,4 @@
 
 ## Summary
 
-* [Project architecture](Architecture.md)
+* [Project architecture](Architecture)
