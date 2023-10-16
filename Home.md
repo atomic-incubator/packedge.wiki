@@ -1,1 +1,5 @@
-Welcome to the packedge wiki!
+# Project Documentation
+
+## Summary
+
+* [Project architecture](Architecture.md)
