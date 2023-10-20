@@ -1,28 +1,28 @@
 # Project architecture
 
--   [Project architecture](#project-architecture)
-    -   [App](#app)
-        -   [Pages](#pages)
-        -   [API routes](#api-routes)
-    -   [Hooks](#hooks)
-    -   [Context](#context)
-    -   [Simple context](#simple-context)
-    -   [Complex context](#complex-context)
-        -   [Actions](#actions)
-        -   [Reducer](#reducer)
-        -   [Provider](#provider)
-    -   [Components](#components)
-    -   [Schemas](#schemas)
-    -   [Types](#types)
-    -   [Lib](#lib)
-    -   [Utils](#utils)
-    -   [Services](#services)
-    -   [Vendors](#vendors)
-    -   [Database](#database)
-        -   [Models](#models)
-        -   [Repositories](#repositories)
-        -   [DTOs](#dtos)
-    -   [Middlewares](#middlewares)
+- [Project architecture](#project-architecture)
+	- [App](#app)
+		- [Pages](#pages)
+		- [API routes](#api-routes)
+	- [Hooks](#hooks)
+	- [Context](#context)
+		- [Simple context](#simple-context)
+		- [Complex context](#complex-context)
+			- [Actions](#actions)
+			- [Reducer](#reducer)
+			- [Provider](#provider)
+	- [Components](#components)
+	- [Schemas](#schemas)
+	- [Types](#types)
+	- [Lib](#lib)
+	- [Utils](#utils)
+	- [Services](#services)
+	- [Vendors](#vendors)
+	- [Database](#database)
+		- [Models](#models)
+		- [Repositories](#repositories)
+		- [DTOs](#dtos)
+	- [Middlewares](#middlewares)
 
 ## App
 
@@ -36,15 +36,15 @@ The `app/` directory contains the applications pages and api routes and lies at 
 
 ## Context
 
-## Simple context
+### Simple context
 
-## Complex context
+### Complex context
 
-### Actions
+#### Actions
 
-### Reducer
+#### Reducer
 
-### Provider
+#### Provider
 
 ## Components
 
