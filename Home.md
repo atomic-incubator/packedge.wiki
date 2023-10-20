@@ -2,4 +2,5 @@
 
 ## Summary
 
-* [Project architecture](Architecture)
+*   [Project architecture](Architecture)
+<!-- * [Stack](stack) -->
